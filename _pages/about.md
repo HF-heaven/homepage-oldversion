@@ -15,9 +15,11 @@ Beyond my academic pursuits, I have a strong appreciation for logic-based puzzle
 
 Recent News
 ======
-* **Dec 2025**: Passed my Ph.D. qualifying examination and advanced to candidacy.
-* **Nov 2025**: Served as Area Chair for ARR (Action Editor for ARR) October 2025.
-* **Aug 2025**: Three papers accepted to EMNLP 2025. Thanks to all collaborators!
+12/2025 Passed my Ph.D. qualifying examination (RPE) and advanced to candidacy.
+
+11/2025 Served as Area Chair for ACL Rolling Review (ARR) - Oct 2025.
+
+08/2025 Three papers accepted to EMNLP 2025. Thanks to all collaborators!
 
 Selected Publications
 ======

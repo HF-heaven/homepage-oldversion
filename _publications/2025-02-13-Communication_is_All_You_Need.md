@@ -7,6 +7,7 @@ excerpt: 'Large Language Models (LLMs) have shown proficiency in generating pers
 date: 2025-02-13
 venue: 'Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL 2025)'
 paperurl: 'https://aclanthology.org/2025.naacl-long.203/'
+github: 'https://github.com/HF-heaven/LLM-based_persuasion_simulator'
 citation: 'Ma, Weicheng, Hefan Zhang, Ivory Yang, Shiyu Ji, Joice Chen, Farnoosh Hashemi, Shubham Mohole et al. &quot;Communication is All You Need: Persuasion Dataset Construction via Multi-LLM Communication.&quot; <i>arXiv preprint arXiv:2502.08896</i> (2025).'
 ---
 

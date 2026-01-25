@@ -24,14 +24,14 @@ Selected Publications
 ### Core Contributions
 
 1. **Enhancing LLM-Based Persuasion Simulations with Cultural and Speaker-Specific Information**  
-   Ma, Weicheng*, **Hefan Zhang***, Shiyu Ji, Farnoosh Hashemi, Qichao Wang, Ivory Yang, Joice Chen, Juanwen Pan, Michael Macy, Saeed Hassanpour, and Soroush Vosoughi. (*Equal contribution)  
+   \{Ma, Weicheng\*, **Hefan Zhang**\*\}, Shiyu Ji, Farnoosh Hashemi, Qichao Wang, Ivory Yang, Joice Chen, Juanwen Pan, Michael Macy, Saeed Hassanpour, and Soroush Vosoughi. (\*Equal contribution)  
    *Findings of the Association for Computational Linguistics: EMNLP 2025*, 2025.  
-   [[Paper]](https://aclanthology.org/2025.findings-emnlp.808/)
+   [[Paper]](https://aclanthology.org/2025.findings-emnlp.808/) | [[GitHub]](https://github.com/HF-heaven/Cross-Cultural-Persuasion-Simulations)
 
 2. **Communication Makes Perfect: Persuasion Dataset Construction via Multi-LLM Communication**  
    Ma, Weicheng, **Hefan Zhang**, Ivory Yang, Shiyu Ji, Joice Chen, Farnoosh Hashemi, Shubham Mohole et al.  
    *Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (NAACL 2025)*, 2025.  
-   [[Paper]](https://aclanthology.org/2025.naacl-long.203/)
+   [[Paper]](https://aclanthology.org/2025.naacl-long.203/) | [[GitHub]](https://github.com/HF-heaven/LLM-based_persuasion_simulator)
 
 3. **Improving Syntactic Probing Correctness and Robustness with Control Tasks**  
    Ma, Weicheng, Brian Wang, **Hefan Zhang**, Lili Wang, Rolando Coto-Solano, Saeed Hassanpour, and Soroush Vosoughi.  
